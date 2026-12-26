@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+.venv/
+__pycache__/
+*.py[cod]
+.coverage
