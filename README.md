@@ -31,7 +31,9 @@ Keep explanations short and focus on one hands-on exercise at a time. Use JavaSc
 8. Propose an approach, implement the metric and run the tests. Review the code, verify fixes and identify any remaining gaps.
 9. When ready, retry independently in 20–30 minutes, then discuss follow-up questions and feedback.
 
-**Checkpoint** — Step 1 is complete. Start step 2 with lists and indexing. The interview is paused before implementation. Revisit the sample at `k = 2` in step 7.
+**Checkpoint** — Collections complete (6 of 6 exercises, 100% complete, 0% remaining). The full plan is 2 of 9 blocks complete (22.2% complete, 77.8% remaining). Start block 3 with indexed iteration using `enumerate`, building on demonstrated use of `for`, accumulation and `break`. The interview is paused before implementation. Revisit the sample at `k = 2` in step 7.
+
+Show current block percentages (completed and remaining) only after an exercise is complete. Show overall course percentages only after completing a block's final exercise. Each of the nine blocks has equal weight. Within the collections block, count five lessons and the final catalog exercise equally.
 
 ### Practice review
 
@@ -44,6 +46,18 @@ The learner independently implemented [delivery pricing](src/basics/conditions.p
 The learner independently implemented [access checks](src/basics/logical_operators.py) and added explicit negation after feedback. The revision uses `not`, `and`, `or` and `else` while preserving the ban for all users, including administrators. It compiled, ran and returned the expected Boolean for all eight examples and all 24 flag combinations across ages 17, 18 and 19.
 
 The learner independently combined discounts, blocking and delivery in [checkout](src/basics/checkout.py). After a guided truth-table review and an explanation of identity versus equality, the learner simplified the VIP condition and distinguished zero from `False`. The revision compiled, ran and passed all 39 checks. The four previously failing free-item cases now charge 500 for delivery. Blocked users still receive `False`.
+
+The learner independently updated the [shopping cart](src/collection/lists.py) after a list operations example. The script compiled and ran on Python 3.14.6. All four output lines matched, and the original list was modified in place. The replacement correctly accounted for the index shift after removing an item.
+
+After guided practice on slice bounds and direction, the learner revised the [transaction slices](src/collection/slicing.py) from six to eight matching outputs on the supplied list. The script compiled, respected the operation restrictions and preserved the input. Optional follow-up: items 4 and 8 use fixed positions and fail on nine and eleven elements. Appending 50 should shift the last four items and bring 100 into the middle slice.
+
+The learner independently updated the [product dictionary](src/collection/dictionaries.py) and corrected the key count after review. All ten requirements passed. The script compiled, preserved the dictionary's identity and reported five keys with the fallback brand. Adding a brand in memory produced six keys and displayed the supplied brand.
+
+The learner independently completed all nine [visitor analytics](src/collection/sets.py) requirements after a set operations example. The script compiled and passed the supplied case and five additional cases covering empty, disjoint and identical visitor sets. It preserved both lists and used no loops. Clarify the union label on line 20 to distinguish the eight unique visitors across both days from the two who visited on both days.
+
+The learner independently revised the [nested catalog](src/collection/nested.py) after feedback. All ten outputs matched, including the updated tags and 10 reserved units. The revision used no loops and modified only the requested fields in place. Changing the first reserve from 3 to 0 in memory produced the expected total of 7. The label on line 37 still has a minor typo.
+
+The learner independently implemented the [catalog report](src/collection/catalog.py) and fixed the zero-price case after feedback on initialization. All 12 fields passed all nine scenarios, including free products, tied prices, negative stock and 1,000 products. Repeated calls preserved the input. The first maximum was selected correctly across 363 additional combinations of prices 0, 1 and 2. The review assumes nonnegative prices.
 
 ## Starter
 
