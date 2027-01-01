@@ -35,15 +35,15 @@ Keep explanations short and focus on one hands-on exercise at a time. Use JavaSc
 
 ### Practice review
 
-The learner's [product card](src/python-basics/variables.py) compiled and ran successfully. All four values and types matched in order. The output includes extra labels and headings, which are acceptable for this drill. Assistance covered IDE setup and identifying an undefined name. The learner corrected it. Next, calculate a total from numeric inputs.
+The learner's [product card](src/basics/variables.py) compiled and ran successfully. All four values and types matched in order. The output includes extra labels and headings, which are acceptable for this drill. Assistance covered IDE setup and identifying an undefined name. The learner corrected it. Next, calculate a total from numeric inputs.
 
-The learner wrote the [order calculator](src/python-basics/arithmetic.py) after requesting the math formulas and corrected the percentage calculation after review. The initial version passed two of five cases. The revision compiled, printed the expected sample output and passed all four amount checks in all five cases, including 0%, 20%, 100% and a change in price and quantity at 10%.
+The learner wrote the [order calculator](src/basics/arithmetic.py) after requesting the math formulas and corrected the percentage calculation after review. The initial version passed two of five cases. The revision compiled, printed the expected sample output and passed all four amount checks in all five cases, including 0%, 20%, 100% and a change in price and quantity at 10%.
 
-The learner independently implemented [delivery pricing](src/python-basics/conditions.py) after a general branching example. The script compiled, printed all eight expected results and returned the correct cost for every integer from 0 through 10,000. The drill requested an explicit `else`. The final return is equivalent here because every earlier branch returns. Explicit `else` remains to be practiced.
+The learner independently implemented [delivery pricing](src/basics/conditions.py) after a general branching example. The script compiled, printed all eight expected results and returned the correct cost for every integer from 0 through 10,000. The drill requested an explicit `else`. The final return is equivalent here because every earlier branch returns. Explicit `else` remains to be practiced.
 
-The learner independently implemented [access checks](src/python-basics/logical_operators.py) and added explicit negation after feedback. The revision uses `not`, `and`, `or` and `else` while preserving the ban for all users, including administrators. It compiled, ran and returned the expected Boolean for all eight examples and all 24 flag combinations across ages 17, 18 and 19.
+The learner independently implemented [access checks](src/basics/logical_operators.py) and added explicit negation after feedback. The revision uses `not`, `and`, `or` and `else` while preserving the ban for all users, including administrators. It compiled, ran and returned the expected Boolean for all eight examples and all 24 flag combinations across ages 17, 18 and 19.
 
-The learner independently combined discounts, blocking and delivery in [checkout](src/python-basics/checkout.py). After a guided truth-table review and an explanation of identity versus equality, the learner simplified the VIP condition and distinguished zero from `False`. The revision compiled, ran and passed all 39 checks. The four previously failing free-item cases now charge 500 for delivery. Blocked users still receive `False`.
+The learner independently combined discounts, blocking and delivery in [checkout](src/basics/checkout.py). After a guided truth-table review and an explanation of identity versus equality, the learner simplified the VIP condition and distinguished zero from `False`. The revision compiled, ran and passed all 39 checks. The four previously failing free-item cases now charge 500 for delivery. Blocked users still receive `False`.
 
 ## Starter
 
